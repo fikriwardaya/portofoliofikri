@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Muhammad Fikri Wardaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Fikri<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#keahlian">Keahlian</a></li>
+                <li><a href="#project">Project & Praktik</a></li>
+                <li><a href="#sertifikat">Sertifikat</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <div class="profile-photo-wrapper">
+                <img src="12410437 3095100705 Muhamad Fikri Wardaya.jpg" alt="Foto Profil Muhammad Fikri Wardaya" class="profile-photo" onerror="this.style.display='none'; document.querySelector('.profile-placeholder').style.display='flex';">
+                <div class="profile-placeholder">
+                    <span>MFW</span>
+                </div>
+            </div>
+            <h1><span class="highlight">Muhammad Fikri Wardaya</span></h1>
+            <p>Siswa TJKT SMK Wikrama Bogor </p>
+            <a href="CV Muhamad Fikri Wardaya.pdf" target="_blank" class="btn">Lihat CV</a>
+        </div>
+    </header>
+
+    <section id="tentang" class="section">
+        <h2>Tentang Saya</h2>
+        <p>Siswa SMK jurusan Teknik Jaringan Komputer dan Telekomunikasi yang berfokus pada Linux Administration, Infrastruktur Jaringan, dan Cloud Computing. Berpengalaman mengembangkan berbagai proyek server, jaringan, dan deployment berbasis Linux.</p>
+    </section>
+
+    <section id="education" class="section bg-darker">
+        <h2>Education</h2>
+        <div class="edu-card">
+            <div class="edu-logo">
+                <img src="logo.png" alt="Logo SMK Wikrama Bogor">
+            </div>
+            <div class="edu-content">
+                <div class="edu-header">
+                    <h3>SMK Wikrama Bogor</h3>
+                    <span class="edu-badge">2024 – Sekarang</span>
+                </div>
+                <p class="edu-jurusan">🎓 Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</p>
+                <p class="edu-alamat">📍 Jl. Raya Wangun No.21, Sindangsari, Bogor Timur, Kota Bogor, Jawa Barat 16720</p>
+                <div class="edu-tags">
+                    <span>Networking</span>
+                    <span>System Admin</span>
+                    <span>Cybersecurity</span>
+                    <span>Linux</span>
+                    <span>Cloud AWS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keahlian" class="section">
+        <h2>Keahlian</h2>
+        <div class="skills-grid-new">
+
+            <div class="skill-card-new">
+                <h3>Linux Administration</h3>
+                <p>Administrasi server Linux menggunakan Debian dan Ubuntu, termasuk konfigurasi SSH, Apache, FTP, serta layanan jaringan.</p>
+            </div>
+
+            <div class="skill-card-new">
+                <h3>MikroTik Configuration</h3>
+                <p>Konfigurasi jaringan menggunakan MikroTik meliputi DHCP, NAT, VLAN, Firewall, Hotspot, dan Bandwidth Management.</p>
+            </div>
+
+            <div class="skill-card-new">
+                <h3>Network Infrastructure</h3>
+                <p>Implementasi dan pengelolaan infrastruktur jaringan komputer, IP Addressing, DNS, DHCP, serta troubleshooting jaringan.</p>
+            </div>
+
+            <div class="skill-card-new">
+                <h3>Cloud Computing</h3>
+                <p>Deployment server pada AWS EC2, konfigurasi Security Group, Elastic IP, serta pengelolaan layanan cloud.</p>
+            </div>
+
+            <div class="skill-card-new">
+                <h3>Virtualization</h3>
+                <p>Membangun lingkungan virtual menggunakan VMware dan VirtualBox untuk simulasi server dan jaringan.</p>
+            </div>
+
+            <div class="skill-card-new">
+                <h3>Server Monitoring</h3>
+                <p>Monitoring performa dan ketersediaan server menggunakan Zabbix untuk memastikan layanan berjalan dengan baik.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="project" class="section">
+        <h2>Project & Praktik</h2>
+        <div class="project-scroll-wrapper">
+            <div class="project-scroll-track">
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Topologi project 1.png', 'Topologi Superlab ASJ Debian 11')" style="cursor:zoom-in;">
+                    <img src="Topologi project 1.png" alt="Topologi Superlab ASJ Debian 11">
+                </div>
+                <div class="cert-info">
+                    <h3>Implementasi Superlab Administrasi Sistem Jaringan (ASJ) Menggunakan Debian</h3>
+                    <a href="https://docs.google.com/document/d/1h1GcXM-vYaUqrTo6p4yW--AvdzlyoPti/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Topologi project 2.png', 'Topologi Enterprise Network & Web Hosting')" style="cursor:zoom-in;">
+                    <img src="Topologi project 2.png" alt="Topologi Enterprise Network MikroTik & AWS">
+                </div>
+                <div class="cert-info">
+                    <h3>Implementasi Infrastruktur Jaringan dan Cloud Server Menggunakan MikroTik & Debian</h3>
+                    <a href="https://docs.google.com/document/d/14VZEtka4dEo-MN-A5F_CwG-oldTML15q/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Topologi project 3.png', 'Topologi NMS Zabbix & AWS RDS')" style="cursor:zoom-in;">
+                    <img src="Topologi project 3.png" alt="Topologi NMS Zabbix AWS RDS">
+                </div>
+                <div class="cert-info">
+                    <h3>Install dan Konfigurasi Network Monitoring System (NMS) Zabbix dengan AWS Relational Database Service (RDS)</h3>
+                    <a href="https://docs.google.com/document/d/1R4xnqH-m28Bq5FLrmKUCA9oWAWgQbVI4/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Topologi project 6.png', 'Build AWS VPC and Launch Dynamic Web Server')" style="cursor:zoom-in;">
+                    <img src="Topologi project 6.png" alt="Topologi AWS VPC Dynamic Web Server">
+                </div>
+                <div class="cert-info">
+                    <h3>Build AWS VPC and Launch Dynamic Web Server</h3>
+                    <a href="https://docs.google.com/document/d/18IAB2IHzS37Zpj56O3Dby4BUBmOsmcU3/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Topologi project 7.png', 'Automation with Ansible')" style="cursor:zoom-in;">
+                    <img src="Topologi project 7.png" alt="Automation with Ansible">
+                </div>
+                <div class="cert-info">
+                    <h3>Automation with Ansible</h3>
+                    <a href="https://docs.google.com/document/d/1Va8GSXJi3_en8ZfNAbJW2SeQjxMt0sc0/edit?usp=drive_link&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Project database.png', 'Databases Server dan phpMyAdmin')" style="cursor:zoom-in;">
+                    <img src="Project database.png" alt="Databases Server dan phpMyAdmin">
+                </div>
+                <div class="cert-info">
+                    <h3>Databases Server dan phpMyAdmin</h3>
+                    <a href="https://docs.google.com/document/d/1jaMWLn9FvCHQnzaLlxjDG5ruRnbN4HV6/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Project aws elatic.png', 'AWS Elastic Compute Cloud (EC2)')" style="cursor:zoom-in;">
+                    <img src="Project aws elatic.png" alt="AWS Elastic Compute Cloud EC2">
+                </div>
+                <div class="cert-info">
+                    <h3>Instalasi Web Server Nginx di AWS Elastic Compute Cloud (EC2)</h3>
+                    <a href="https://docs.google.com/document/d/1sdKbaSM-uzyUaweQSypK78SHIsydbQn0/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Project cyberpanel.png', 'Install CyberPanel')" style="cursor:zoom-in;">
+                    <img src="Project cyberpanel.png" alt="Install CyberPanel">
+                </div>
+                <div class="cert-info">
+                    <h3>Install CyberPanel</h3>
+                    <a href="https://docs.google.com/document/d/1ma9A9ytl1_VMXFbEHLPCqeuGu4Mfoj7U/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Project cyberpanel wordpress.png', 'Install WordPress di CyberPanel')" style="cursor:zoom-in;">
+                    <img src="Project cyberpanel wordpress.png" alt="Install WordPress di CyberPanel">
+                </div>
+                <div class="cert-info">
+                    <h3>Install WordPress di CyberPanel</h3>
+                    <a href="https://docs.google.com/document/d/1X7LQ0tb_k1nfLs1h16_HeSH3d2ZPx-Yr/edit?usp=sharing&ouid=114164806045156639777&rtpof=true&sd=true" target="_blank" class="cert-btn">Lihat Dokumentasi →</a>
+                </div>
+            </div>
+
+            </div><!-- end project-scroll-track -->
+        </div><!-- end project-scroll-wrapper -->
+    </section>
+
+    <section id="sertifikat" class="section bg-darker">
+        <h2>Sertifikat</h2>
+        <div class="cert-grid-new">
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Netwok Fundamental-1.png', 'Network Fundamental – Aguna Course')" style="cursor:zoom-in;">
+                    <img src="Netwok Fundamental-1.png" alt="Network Fundamental">
+                </div>
+                <div class="cert-info">
+                    <h3>Network Fundamental</h3>
+                    <p>Aguna Course</p>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Virtual Machine Fundamental-1.png', 'Virtual Machine Fundamental – Aguna Course')" style="cursor:zoom-in;">
+                    <img src="Virtual Machine Fundamental-1.png" alt="Virtual Machine Fundamental">
+                </div>
+                <div class="cert-info">
+                    <h3>Virtual Machine Fundamental</h3>
+                    <p>Aguna Course</p>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Aguna Course-Linux Fundamental-1.png', 'Linux Fundamental – Aguna Course')" style="cursor:zoom-in;">
+                    <img src="Aguna Course-Linux Fundamental-1.png" alt="Linux Fundamental">
+                </div>
+                <div class="cert-info">
+                    <h3>Linux Fundamental</h3>
+                    <p>Aguna Course</p>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Cisco Networking Academy – Cybersecurity Essentials-1.png', 'Cybersecurity Essentials – Cisco Networking Academy')" style="cursor:zoom-in;">
+                    <img src="Cisco Networking Academy – Cybersecurity Essentials-1.png" alt="Cybersecurity Essentials">
+                </div>
+                <div class="cert-info">
+                    <h3>Cybersecurity Essentials</h3>
+                    <p>Cisco Networking Academy</p>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('Cisco Networking Academy – Introduction To Cybersecurity-1.png', 'Introduction To Cybersecurity – Cisco Networking Academy')" style="cursor:zoom-in;">
+                    <img src="Cisco Networking Academy – Introduction To Cybersecurity-1.png" alt="Introduction To Cybersecurity">
+                </div>
+                <div class="cert-info">
+                    <h3>Introduction To Cybersecurity</h3>
+                    <p>Cisco Networking Academy</p>
+                </div>
+            </div>
+
+            <div class="cert-card-new fade-up">
+                <div class="cert-preview-img" onclick="openLightbox('ID-Networkers-Belajar Linux Dari Nol-1.png', 'Belajar Linux Dari Nol – ID Networkers')" style="cursor:zoom-in;">
+                    <img src="ID-Networkers-Belajar Linux Dari Nol-1.png" alt="Belajar Linux Dari Nol">
+                </div>
+                <div class="cert-info">
+                    <h3>Belajar Linux Dari Nol</h3>
+                    <p>ID Networkers</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="kontak" class="section">
+        <h2>Kontak</h2>
+        <div class="contact-grid">
+
+            <a href="mailto:fikriwardaya1933@gmail.com" class="contact-card">
+                <div class="contact-icon gmail-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 2-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg>
+                </div>
+                <div class="contact-text">
+                    <span class="contact-label">Gmail</span>
+                    <span class="contact-value">fikriwardaya1933@gmail.com</span>
+                </div>
+            </a>
+
+            <a href="https://wa.me/NOMORWA" target="_blank" class="contact-card">
+                <div class="contact-icon wa-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.855L.057 23.428a.75.75 0 0 0 .915.915l5.573-1.475A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.944 9.944 0 0 1-5.073-1.38l-.363-.215-3.808 1.008 1.008-3.808-.215-.363A9.944 9.944 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+                </div>
+                <div class="contact-text">
+                    <span class="contact-label">WhatsApp</span>
+                    <span class="contact-value">+62 831-4626-7663</span>
+                </div>
+            </a>
+
+            <a href="https://www.instagram.com/daday__55/" target="_blank" class="contact-card">
+                <div class="contact-icon ig-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                </div>
+                <div class="contact-text">
+                    <span class="contact-label">Instagram</span>
+                    <span class="contact-value">@daday__55</span>
+                </div>
+            </a>
+
+            <a href="https://linkedin.com/in/fikri-wardaya" target="_blank" class="contact-card">
+                <div class="contact-icon li-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </div>
+                <div class="contact-text">
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">fikri-wardaya</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Fikri Wardaya. All rights reserved.</p>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox-overlay" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        <img id="lightbox-img" src="" alt="">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
